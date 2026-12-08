@@ -865,46 +865,86 @@ https://cdn.livega.tv/live/00a2f7fc549fc71336f7e38b3f5082fe/index.m3u8
 https://cdn.livega.tv/live/8eef6cecd0622651b5c666b1dfea552d/index.m3u8
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", SABong 6
 https://cdn.livega.tv/live/dc09d2cf9561f03e6ab63583a1724dfc/index.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loachim_s21a562bb4.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LỬNG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loalung_s2c4a3885b.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LONG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loalong_s29809fd2b.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A MÌN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loamin_s252f8f4c5.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PÁO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loapao_s2e1963d01.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÀY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loatay_s25ccbf9a5.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÔN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loaton_s2619d22b3.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PHÁO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loaphao_s257501797.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A KA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loaka_s23fff0a7e.m3u8
-#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A BỆU
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://tradatv.live/
-https://tradatv-s2.b-cdn.net/live/loabeu_s2102a3571.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Triệu Hằng) 20
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-20.m3u8 
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM (Trần Hoàng) 19
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-19.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Trần Cảnh) 18
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-18.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 17
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-17.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Nguyễn Đảm) 16
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-16.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Trần Hoàng) 15
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-15.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Trần Cảnh) 14
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-14.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Trần Hoàng) 13
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-13.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Nguyễn Ánh) 12
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-12.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Nguyễn Đảm) 11
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-11.m3u8
+#EXTINF:0, 21:00 08/12 ⚽ Vicenza vs Mantova (Nguyễn Ánh) 10
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-10.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Ngô Quyền) 9
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-9.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Doanh Chính) 8
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-8.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Triệu Hằng) 7
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-7.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 6
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-6.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 5
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-5.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 4
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-4.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 3
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-3.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Doanh Chính) 2
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-2.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM(Tôn Quyền) 1
+#EXTVLCOPT:http-referrer=https://vsc365.com/
+#EXTVLCOPT:network-caching=1000
+https://wncdnhls-global.losartang.org/live/vsc-channel-1.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", RICKY
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -937,6 +977,10 @@ https://stm6dad62063600.stream.hdplaylink.com/sklive/butchi/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://stm6dad62063600.stream.hdplaylink.com/sklive/kai/playlist.m3u8
+#EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", NOBITA
+#EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", CÀ RỐT
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -1026,6 +1070,12 @@ https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png", BLV Gà Siêu Son
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",Gà Siêu Gáy + Gà Siêu Ngố
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live2.zktsva.app/live/097815.flv
+#EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",Gà Siêu Phệ + Gà Siêu Quỷ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live2.zktsva.app/live/126492.flv
 #EXTINF:-1 group-title="🔴 ⚽ 🏐 GÀ VÀNG 24h" tvg-logo="https://cdn.gavangtv2026c.com/2026/07/cropped-gavangtv-logo.webp", BLV SÚP LƠ
 https://playback.livetl004.com/live/6a9a5525864ea536c2577392.flv
 #EXTINF:-1 group-title="🔴 ⚽ 🏐 GÀ VÀNG 24h" tvg-logo="https://cdn.gavangtv2026c.com/2026/07/cropped-gavangtv-logo.webp", BLV CRIS
