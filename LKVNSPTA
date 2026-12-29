@@ -177,33 +177,49 @@ http://14.hls.gd/ch447/mono.m3u8?token=adilgold.v2_2lQhL43YUYBAJOmr721BwCCYfCuEl
 #EXTINF:-1 group-title="🔴 ⚽🏀🏐🥎 LKVNENT",| Ice Hockey TV
 #EXTVLCOPT:network-caching=1000
 http://14.hls.gd/ch663/mono.m3u8?token=adilgold.v2_chphXLiddGsUugoJUamvxQC-ui0qoJkiHTMCRvmf0sOZ-DrJpYzSDsWPsA4-Gh3avvf0N5GT_KdC
-#EXTINF:-1 tvg-id="vtv1hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/1.png", VTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=2
-#EXTINF:-1 tvg-id="vtv2hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/2.png", VTV2
-https://vmttv.dpdns.org/tv360/?id=vtv2
-#EXTINF:-1 tvg-id="vtv3hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/3.png", VTV3
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV1 HD
+#EXTVLCOPT:network-caching=1000
+https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV2 HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV3 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTVLCOPT:network-caching=1000
 https://vmttv.dpdns.org/tv360/?id=vtv3
-#EXTINF:-1 tvg-id="vtv4hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/4.png" , VTV4
-https://vmttv.dpdns.org/tv360/?id=vtv4
-#EXTINF:-1 tvg-id="vtv5hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/5.png" , VTV5
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV4 HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV5 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTVLCOPT:network-caching=1000
 https://freem3u.xyz/api/live/play.m3u8?vid=110
-#EXTINF:-1 tvg-id="vtv6hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/8.png", VTV6
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV6 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTVLCOPT:network-caching=1000
 https://vmttv.dpdns.org/tv360/?id=vtv6
-#EXTINF:-1 tvg-id="vtv7hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/9.png", VTV7
-https://vmttv.dpdns.org/tv360/?id=vtv7
-#EXTINF:-1 tvg-id="vtv8hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/10.png" catchup="default" catchup-days="2", VTV8
-https://vmttv.dpdns.org/tv360/?id=vtv8
-#EXTINF:-1 tvg-id="vtv9hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/11.png", VTV9
-https://vmttv.dpdns.org/tv360/?id=vtv9
-#EXTINF:-1 tvg-id="vtv10hd" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/12.png", VTV10
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV7 HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV8 HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV9 HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV10 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTVLCOPT:network-caching=1000
 https://vmttv.dpdns.org/tv360/?id=vtv10
-#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/6.png", VTV5 Tây Nam Bộ
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
-#EXTINF:-1 tvg-id="vtv5hdtn" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://r2.epg.io.vn/2026-09-17/7.png", VTV5 Tây Nguyên
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
-#EXTINF:-1 tvg-id="vietnamtoday" group-title="🔴🌐 ĐỊA PHƯƠNG" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/VietnamToday.jpg", Vietnam Today
-https://freem3u.xyz/api/live/play.m3u8?vid=9951
-https://vmttv.dpdns.org/tv360/?id=vtv10
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV5 TÂY NAM BỘ HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VTV5 TÂY NGUYÊN HD
+#EXTVLCOPT:network-caching=1000
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
+#EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", VIETNAM TODAY HD
+#EXTVLCOPT:network-caching=1000
+https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", ANTV 
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 group-title="🔴🌐 ĐỊA PHƯƠNG", QPVN 
@@ -550,87 +566,87 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL41
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=7343b6fa4b7380c2f969429b1ccb0527&wsABSTime=1794248029
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=7343b6fa4b7380c2f969429b1ccb0527&wsABSTime=1794248029
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL42
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=261413573cd095d9b59223fa7d69735a&wsABSTime=1793309623
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=261413573cd095d9b59223fa7d69735a&wsABSTime=1793309623
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL43
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=bbe3b0e1113fd5d11b1d2b43e7d39c28&wsABSTime=1794348006
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL44
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=1a0b40256157a685e98722d608df211e&wsABSTime=1794348164
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=1a0b40256157a685e98722d608df211e&wsABSTime=1794348164
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=5c5c088088b0bc1127fa671478fc778c&wsABSTime=1793309594
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=5c5c088088b0bc1127fa671478fc778c&wsABSTime=1793309594
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL53
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel53.flv?wsSecret=d1bfc0f7a0569dd85d941ece5d29ef37&wsABSTime=1793309337
+https://live1.zelvarmediatransit.com/live/channel53.flv?wsSecret=d1bfc0f7a0569dd85d941ece5d29ef37&wsABSTime=1793309337
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL55
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel55.flv?wsSecret=66b47bdf70a1f6908e4036cd016d210c&wsABSTime=1793309464
+https://live1.zelvarmediatransit.com/live/channel55.flv?wsSecret=66b47bdf70a1f6908e4036cd016d210c&wsABSTime=1793309464
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL56
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel56.flv?wsSecret=1d8a76834183b60b14a2f8b9110e3ad2&wsABSTime=1793309437
+https://live1.zelvarmediatransit.com/live/channel56.flv?wsSecret=1d8a76834183b60b14a2f8b9110e3ad2&wsABSTime=1793309437
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel57.flv?wsSecret=d3ceda17ae8e78c8735e0f6269f7d9bb&wsABSTime=1793293573
+https://live1.zelvarmediatransit.com/live/channel57.flv?wsSecret=d3ceda17ae8e78c8735e0f6269f7d9bb&wsABSTime=1793293573
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL58
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel58.flv?wsSecret=87951e46cbd2a0ffb7e663178705c069&wsABSTime=1793294296
+https://live1.zelvarmediatransit.com/live/channel58.flv?wsSecret=87951e46cbd2a0ffb7e663178705c069&wsABSTime=1793294296
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL59
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel59.flv?wsSecret=ad32fdba2530a3243674e35b402aa8c8&wsABSTime=1793294233
+https://live1.zelvarmediatransit.com/live/channel59.flv?wsSecret=ad32fdba2530a3243674e35b402aa8c8&wsABSTime=1793294233
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL60
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=ea4ec697f35671d66e0810d4896cf0c4&wsABSTime=1793294386
+https://live1.zelvarmediatransit.com/live/channel60.flv?wsSecret=ea4ec697f35671d66e0810d4896cf0c4&wsABSTime=1793294386
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL61
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel61.flv?wsSecret=31b8e74ddb8056393562a7c15cd154dd&wsABSTime=1793293796
+https://live1.zelvarmediatransit.com/live/channel61.flv?wsSecret=31b8e74ddb8056393562a7c15cd154dd&wsABSTime=1793293796
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL62
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel62.flv?wsSecret=4d9d618f65d7ca2744a41b5768520a63&wsABSTime=1793293846
+https://live1.zelvarmediatransit.com/live/channel62.flv?wsSecret=4d9d618f65d7ca2744a41b5768520a63&wsABSTime=1793293846
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL63
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel63.flv?wsSecret=fe43564b1093036316e2a070505a8ca1&wsABSTime=1793293822
+https://live1.zelvarmediatransit.com/live/channel63.flv?wsSecret=fe43564b1093036316e2a070505a8ca1&wsABSTime=1793293822
 #EXTINF:-1 group-title="🔴🌐LIVE SPORTS",| XL65
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel65.flv?wsSecret=95a5208eae433b06b4e5ba4f410b923b&wsABSTime=1793293867
+https://live1.zelvarmediatransit.com/live/channel65.flv?wsSecret=95a5208eae433b06b4e5ba4f410b923b&wsABSTime=1793293867
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV BRIAN
 https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1791801921-0-0-1d9a834b523e2e3a419693969d6365ce
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV HENDRY
@@ -651,25 +667,21 @@ https://live05.wecile.app/live/19919577.m3u8
 https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV 247
 https://live05.wecile.app/live/90865415.m3u8 
-#EXTINF:-1 group-title="🏀 BASKETBALL", | BLV TARZAAN
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="🏀 BASKETBALL", | BLV LIPTON
-https://live05.wecile.app/live/89756030.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV ALAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel25.flv
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV TOMMY 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel29.flv
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTINF:-1 group-title="🏀 BASKETBALL", | BLV KOBE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel27.flv
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTINF:-1 group-title="🏀 BASKETBALL", | NBA TV
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6491/index.m3u8
 #EXTINF:-1 group-title="🏀 BASKETBALL",  | Sky Sport Basket
@@ -694,27 +706,27 @@ https://stm6dad62063600.stream.hdplaylink.com/sklive/teppy/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel33.flv
+https://live1080.nyxelledgepipeline.com/live/channel33.flv
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Superliga Feminina SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=ec0047edda1fe2b0ce7d90da890ad5eb&wsABSTime=1793098407
+https://live1.zelvarmediatransit.com/live/channel81.flv?wsSecret=ec0047edda1fe2b0ce7d90da890ad5eb&wsABSTime=1793098407
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Superliga MEN SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=795aec0c78bf2504c827e5236fe0b33e&wsABSTime=1793098547
+https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=795aec0c78bf2504c827e5236fe0b33e&wsABSTime=1793098547
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |XL82
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=1b2f9c0a26960d40eb6c779ca0afe60e&wsABSTime=1794348311
+https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=1b2f9c0a26960d40eb6c779ca0afe60e&wsABSTime=1794348311
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |XL83
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=d0d70350be2cacdb62e0297ac0a21b07&wsABSTime=1794348424
+https://live1.zelvarmediatransit.com/live/channel83.flv?wsSecret=d0d70350be2cacdb62e0297ac0a21b07&wsABSTime=1794348424
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Polsat Sport 1 HD PL
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7296/index.m3u8
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Polsat Sport 2 HD PL
@@ -735,9 +747,6 @@ http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19068/index.m3u8
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2145/index.m3u8
 #EXTINF:-1 group-title="🏐 VOLLEYBALL", |Viju+ Sport
 http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/160/index.m3u8
-#EXTINF:-1 group-title="🏐 VOLLEYBALL", |Viju+ Sport HD
-#EXTVLCOPT:network-caching=1000
-http://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🥎 TENNIS", | TA
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 group-title="🥎 TENNIS", | BEIN 
@@ -827,32 +836,32 @@ https://cdn.sports-cas889abxfileposo.site/live/live1861/index.m3u8|Referer=https
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel61.flv?wsSecret=6c1a5e0bba09a60515cd6bfeae3ed71e&wsABSTime=1793139899
+https://live1.zelvarmediatransit.com/live/channel61.flv?wsSecret=6c1a5e0bba09a60515cd6bfeae3ed71e&wsABSTime=1793139899
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", XÔI LẠC 62
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel62.flv?wsSecret=d21f17caae32c0197c914bf04d16b6a3&wsABSTime=1793140391
+https://live1.zelvarmediatransit.com/live/channel62.flv?wsSecret=d21f17caae32c0197c914bf04d16b6a3&wsABSTime=1793140391
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", XÔI LẠC 63
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel63.flv?wsSecret=cf8a8450e411cf3df3365e7885c319d3&wsABSTime=1793140077
+https://live1.zelvarmediatransit.com/live/channel63.flv?wsSecret=cf8a8450e411cf3df3365e7885c319d3&wsABSTime=1793140077
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", XÔI LẠC 87
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel87.flv?wsSecret=f70c1104ebda0a4ae20e8362613d9869&wsABSTime=1793230972
+https://live1.zelvarmediatransit.com/live/channel87.flv?wsSecret=f70c1104ebda0a4ae20e8362613d9869&wsABSTime=1793230972
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", XÔI LẠC 88
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel88.flv?wsSecret=41c24bee240aa0842482291ed4d87fd5&wsABSTime=1793231143
+https://live1.zelvarmediatransit.com/live/channel88.flv?wsSecret=41c24bee240aa0842482291ed4d87fd5&wsABSTime=1793231143
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", XÔI LẠC 89
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live1.quickscoreboardz.com/live/channel89.flv?wsSecret=b1756b56e43b540726f13f7803f685cf&wsABSTime=1793231023
+https://live1.zelvarmediatransit.com/live/channel89.flv?wsSecret=b1756b56e43b540726f13f7803f685cf&wsABSTime=1793231023
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", SABong 1
 https://cdn.livega.tv/live/2d1ec3fa09775764196971c8840bc6ab/index.m3u8
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", SABong 2
@@ -865,6 +874,42 @@ https://cdn.livega.tv/live/00a2f7fc549fc71336f7e38b3f5082fe/index.m3u8
 https://cdn.livega.tv/live/8eef6cecd0622651b5c666b1dfea552d/index.m3u8
 #EXTINF:-1 group-title="🔴 BADMINTON vs POOL", SABong 6
 https://cdn.livega.tv/live/dc09d2cf9561f03e6ab63583a1724dfc/index.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A CHIM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loachim_s21a562bb4.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LỬNG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loalung_s2c4a3885b.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A LONG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loalong_s29809fd2b.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A MÌN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loamin_s252f8f4c5.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loapao_s2e1963d01.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÀY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loatay_s25ccbf9a5.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A TÔN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loaton_s2619d22b3.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A PHÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loaphao_s257501797.m3u8
+#EXTINF:-1 group-title="⚽🏐 TRÀ ĐÁ TV", LÒ A KA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://tradatv.live/
+https://tradatv-s2.b-cdn.net/live/loaka_s23fff0a7e.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", RICKY
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -897,10 +942,6 @@ https://stm6dad62063600.stream.hdplaylink.com/sklive/butchi/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://stm6dad62063600.stream.hdplaylink.com/sklive/kai/playlist.m3u8
-#EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", NOBITA
-#EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
 #EXTINF:-1 group-title="⚽ 🏐 SAO CHUỐI TV", CÀ RỐT
 #EXTVLCOPT:http-referrer=https://vip3.saoketv40.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -990,12 +1031,6 @@ https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png", BLV Gà Siêu Son
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",Gà Siêu Gáy + Gà Siêu Ngố
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://live2.zktsva.app/live/097815.flv
-#EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33 SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png",Gà Siêu Phệ + Gà Siêu Quỷ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://live2.zktsva.app/live/126492.flv
 #EXTINF:-1 group-title="🔴 ⚽ 🏐 GÀ VÀNG 24h" tvg-logo="https://cdn.gavangtv2026c.com/2026/07/cropped-gavangtv-logo.webp", BLV SÚP LƠ
 https://playback.livetl004.com/live/6a9a5525864ea536c2577392.flv
 #EXTINF:-1 group-title="🔴 ⚽ 🏐 GÀ VÀNG 24h" tvg-logo="https://cdn.gavangtv2026c.com/2026/07/cropped-gavangtv-logo.webp", BLV CRIS
@@ -1036,167 +1071,167 @@ https://playback.livetl006.com/live/69d37c3a4da3e15776b6db56.flv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel1.flv
+https://live1080.nyxelledgepipeline.com/live/channel1.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 FABIO 2  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel2.flv
+https://live1080.nyxelledgepipeline.com/live/channel2.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 XOILAC 3  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel3.flv
+https://live1080.nyxelledgepipeline.com/live/channel3.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 TOM 4  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel4.flv
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 NICK 5 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel5.flv
+https://live1080.nyxelledgepipeline.com/live/channel5.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 MAX 6  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel6.flv
+https://live1080.nyxelledgepipeline.com/live/channel6.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 JEAN 7  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel7.flv
+https://live1080.nyxelledgepipeline.com/live/channel7.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 BEE 8  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel8.flv
+https://live1080.nyxelledgepipeline.com/live/channel8.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 TONI 9  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel9.flv
+https://live1080.nyxelledgepipeline.com/live/channel9.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 POLO 10  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel10.flv
+https://live1080.nyxelledgepipeline.com/live/channel10.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 ASTRA 11  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel11.flv
+https://live1080.nyxelledgepipeline.com/live/channel11.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 JOHAN 12  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel12.flv
+https://live1080.nyxelledgepipeline.com/live/channel12.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 XMEN 13  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel13.flv
+https://live1080.nyxelledgepipeline.com/live/channel13.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 HIRO 14  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel14.flv
+https://live1080.nyxelledgepipeline.com/live/channel14.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 BRADY 15 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel15.flv
+https://live1080.nyxelledgepipeline.com/live/channel15.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 RIO 16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel16.flv
+https://live1080.nyxelledgepipeline.com/live/channel16.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 NEMO 17  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel17.flv
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 KEN 18  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel18.flv
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 FILIP 19  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel19.flv
+https://live1080.nyxelledgepipeline.com/live/channel19.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 SILVA 20  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel20.flv
+https://live1080.nyxelledgepipeline.com/live/channel20.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 RAVEN 21  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel21.flv
+https://live1080.nyxelledgepipeline.com/live/channel21.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 ZANE 22  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel22.flv
+https://live1080.nyxelledgepipeline.com/live/channel22.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 LOGAN 23  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel23.flv
+https://live1080.nyxelledgepipeline.com/live/channel23.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 FELIX 24  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel24.flv
+https://live1080.nyxelledgepipeline.com/live/channel24.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🏀ALAN 25  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel25.flv
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 XOILAC 26 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel26.flv
+https://live1080.nyxelledgepipeline.com/live/channel26.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🏀KOBE 27  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel27.flv
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 OLER 28  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel28.flv
+https://live1080.nyxelledgepipeline.com/live/channel28.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🏀TOMMY 29  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel29.flv
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🎮MARTY 30  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel30.flv
+https://live1080.nyxelledgepipeline.com/live/channel30.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🥎LUCAS 31  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel31.flv
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🥎VIC 32  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel32.flv
+https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTINF:-1 group-title="⚽ XÔI LẠC TV", 🟢 🏐TYSON 33  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:network-caching=1000
-https://live2.jorvakstreamcache.com/live/channel33.flv
+https://live1080.nyxelledgepipeline.com/live/channel33.flv
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", COZY
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="⚽ 🏀 COLA TV", FANTA
@@ -1278,7 +1313,7 @@ https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1794367104-0-0-a3f5
 #EXTINF:-1 group-title="⚽ SOCOLIVE", JINWOO
 https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1795086103-0-0-861cb2748b02dadd525d96ce5e299208
 #EXTINF:-1 group-title="⚽ SOCOLIVE", KAN
-https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=9a30a67b4b87e0066f01e49ae243a5b4&txTime=6b045d18
+https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=62ab7395309e02a6da88d1b9786a8d8b&txTime=6af4248b
 #EXTINF:-1 group-title="⚽ SOCOLIVE", KENCHU
 https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1794389699-0-0-9c6eecfe1742f31ca964f74087447510
 #EXTINF:-1 group-title="⚽ SOCOLIVE", LÃO LÂM
@@ -1296,7 +1331,7 @@ https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=a333ba98369e9e79e22
 #EXTINF:-1 group-title="⚽ SOCOLIVE", PEWPEW
 https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1794389223-0-0-de49159f765db0f95b7e6108ebc5a00d
 #EXTINF:-1 group-title="⚽ SOCOLIVE", RAMBO
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=a6b40ba931fade0161bc29113fc07c2d&txTime=6b045d1c
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=a0170e90e1741de1c11d4256b7cf2ebc&txTime=6af48fc8
 #EXTINF:-1 group-title="⚽ SOCOLIVE", RICKHANTER
 https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=d00001624b448cfb837fa934aa786e0f&txTime=6aff1ea2
 #EXTINF:-1 group-title="⚽ SOCOLIVE", ROSI
@@ -1332,7 +1367,7 @@ https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1794394614-0-0-7093
 #EXTINF:-1 group-title="⚽ SOCOLIVE", BÉO
 https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=fb385e872193c774a02aca8f5abcaf39&txTime=6af47adb
 #EXTINF:-1 group-title="⚽ SOCOLIVE", BLV ĐỐM
-https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1795430243-0-0-1c341f92b4c65890964873dd0290a966
+https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=760ea9457d4c87536d370b8d529749df&txTime=6af42cb7
 #EXTINF:-1 group-title="⚽ SOCOLIVE", BÚN ĐẬU
 https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1794389541-0-0-95a79c92ac95c698f35cb9b7c811c093
 #EXTINF:-1 group-title="⚽ SOCOLIVE", CÁO
@@ -1361,6 +1396,1791 @@ https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=64c9e72a9f553c68951
 https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1794389670-0-0-e05fae3a2ae09c193a1a71bfe09cae1b
 #EXTINF:-1 group-title="⚽ SOCOLIVE", THẠCH TÚ
 https://pull.niues.live/live/stream-9912116_lhd.m3u8?auth_key=1794394607-0-0-67d44d38655c32d533ea7ced0e804028
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Tennis HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6546/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tring Sport 1 HD AL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31563/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tring Sport 2 HD AL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31564/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tring Sport 3 HD AL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31565/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport 1 HD HU
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31568/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Футбол UHD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19430/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1 UHD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19432/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport 2 HD HU
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31569/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 UHD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19431/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Nova Sport 3 HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31570/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Nova Sport 4 HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31571/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 1 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31572/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 2 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31573/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 3 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31574/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 5 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31575/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 6 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31576/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cytavision Sports 7 GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31577/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 1 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31578/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 2 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31579/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 3 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31581/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 4 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31582/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 5 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31583/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 6 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31584/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 7 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31585/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 8 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31586/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport 9 HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31587/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Cosmote Sport Highlights HD GR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31588/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV+ HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31590/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Canal 11 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31592/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Extra HD RO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31595/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Liverpool FC TV UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31596/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Esport HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31597/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Fight HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31598/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Premium 1 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31599/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Premium 2 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31600/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Premium 3 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31601/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 1 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31602/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 3 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31603/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 4 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31605/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 5 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31606/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 6 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31607/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 7 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31608/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 8 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31609/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 9 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31610/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 1x2 HD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31611/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Racing HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9335/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Premier League HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9334/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Mix HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9310/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Main Event HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9308/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Golf HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9293/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Football HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9289/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports F1 HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9283/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Cricket HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9258/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports+ HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9248/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Action HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/9155/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Premier Sports 1 HD 50 UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2160/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Старт Триумф HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16034/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",5Sport 4K IL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16019/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Golf HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5043/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Premier League HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5042/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Мир Баскетбола HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20004/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Extreme Sports HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20028/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Танцуй!
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14023/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +4 (Алтай)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15289/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",KHL Prime HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19396/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX Be On Edge Live 1 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19422/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX Be On Edge Live 2 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19423/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX Be On Edge HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19424/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Страна
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/107/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6012/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +3 (Омск)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15432/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6023/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +8
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6052/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Motorvision+ DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6112/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky 1 AU
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6122/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Austria 2 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6113/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Canal+ Sport 2 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6099/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Band Sports BR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6158/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Планета
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/123/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Футбол 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/124/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",KHL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/519/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Футбол 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/522/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Арена
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/528/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Игра
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/529/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Футбол 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/530/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Премьер
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/531/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/535/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/141/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Extreme Sports
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/144/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Боец
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/150/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Viju+ Sport
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/160/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",MMA-TV.com
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/843/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Бокс ТВ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/870/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Старт FHD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2154/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Футбол
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5050/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport News HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2477/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 1 FHD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2478/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 2 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2479/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2480/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Austria 1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2492/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",beIN Sports 1 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2499/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",beIN Sports 2 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2500/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",beIN Sports 3 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2501/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Canal+ Sport HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2502/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport 1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2503/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TNT Sports 1 FHD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2505/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TNT Sports 2 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2506/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Star Sports 2 IN
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2507/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Star Sports 1 IN
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2508/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",YAS Sports AE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2511/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ON Sport 1 HD EG
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2512/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eleven Sports 2 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2517/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eleven Sports 1 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2518/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Canal+ Sport 5 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2519/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TVP Sport HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2520/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DIGI Sport 2 HD RO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2522/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DIGI Sport 1 HD RO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2523/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DIGI Sport 3 HD RO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2524/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 1 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2525/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 2 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2526/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 3 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2527/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 4 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2528/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 5 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2529/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sporting TV FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2530/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 1 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2531/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 2 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2532/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 4 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2534/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 5 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2535/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 6 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2536/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DIGI Sport 4 HD RO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2538/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV 2 Sport 2 HD NO
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2540/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",MTV Viihde HD FI
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2541/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",RMC Sport 1 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2545/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",RMC Sport 2 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2546/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",RMC Sport 3 HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2547/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport 1 LT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2548/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 1 FHD RS
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2550/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ČT sport HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2551/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Nova Sport 1 HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2555/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Nova Sport 2 HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2556/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport 2 HD CZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2557/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Ziggo Sport 3 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2559/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Ziggo Sport HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2560/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Ziggo Sport 2 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2561/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Infosport+ HD FR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2544/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports 1 HD orig
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6541/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports 2 HD orig
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6542/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6543/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6544/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Футбол HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6554/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Premier Sports 1 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6555/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6556/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TNT Sports 3 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6564/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TNT Sports 1 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6566/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 3 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7062/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 2 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7234/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 3 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7235/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 5 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7237/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 6 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7238/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 7 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7239/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 8 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7240/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Bundesliga 9 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7241/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 1 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7263/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 2 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7264/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 3 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7265/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 4 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7266/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 5 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7267/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 6 FHD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7268/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 1 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7269/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 2 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7270/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 3 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7271/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 4 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7272/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 5 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7273/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 6 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7274/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 7 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7275/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub 8 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7276/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub Golf HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7277/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport Klub Fight HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7278/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport 1 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7296/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport 3 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7303/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Premium 1 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7304/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Premium 2 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7305/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Extra 3 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7306/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Extra 4 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7307/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport 2 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7308/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Extra 2 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7309/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Extra 1 HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7310/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Polsat Sport Fight HD PL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7311/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports 1 HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7322/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports 2 HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7323/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",CBS Sports Network HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7324/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",NBC Sports Network HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7327/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",NHL Network HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7328/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 1 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7329/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 2 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7330/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 3 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7331/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 4 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7332/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 5 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7333/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Arena Sport 6 HD HR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7334/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Premier League HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7335/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Football HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7336/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Main Event HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7337/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Mix HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7339/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Action HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7340/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Racing HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7341/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports F1 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7342/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Cricket HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7343/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sports Golf HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7344/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV 2 Sport HD DK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7355/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Триколор SPORTS 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7360/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Триколор SPORTS 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7361/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Триколор SPORTS 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7362/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Триколор SPORTS 4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7363/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Триколор SPORTS 5
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7364/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Мир Баскетбола
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/10033/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Хоккей ТВ HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/10039/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ТВ SPORTS HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/10057/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Мяч HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/10058/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",StrahTV WWE Russian
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/11056/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Football SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/11110/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Vinter SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/11111/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Football HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12032/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Motor HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12033/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV4 Hits HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12034/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV4 Sportkanalen HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12035/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV4 Stars HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12042/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1 HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12047/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12048/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Extra SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12074/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Golf SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12077/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Vinter HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12078/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Premium SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12079/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TV3 Sport SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/12100/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14186/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14187/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14188/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14189/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 5
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14190/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Окко Event 6
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14191/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Живи Активно HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15143/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1 FHD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15179/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports HD UA orig
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15183/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports+ HD UA orig
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15184/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Q Sport.KG HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15238/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +2 (Уфа)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15307/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +0 (Липецк)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15314/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +7 (Владивосток)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15335/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +4 (Томск)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15387/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +0 (Белгород)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15409/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч ТВ +0 (Элиста)
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/15448/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Red Bull TV HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16039/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Red Bull TV HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16040/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Go3 Sport 1 HD EE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18000/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Go3 Sport 2 HD EE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18001/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Go3 Sport 1 HD LV
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18011/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Go3 Sport 2 HD LV
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18012/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Best4Sport HD LV
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18016/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Best4Sport 2 HD LV
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18015/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Go3 Sport Open HD LV
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18025/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport F1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19022/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sportdigital Fussball HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19023/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport F1 DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19027/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19028/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 3 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19030/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 4 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19031/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 5 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19032/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 6 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19033/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 7 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19034/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 8 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19035/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 9 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19036/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 10 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19037/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 1 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19042/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 2 HD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19043/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport UHD DE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19044/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TNT Sports 4 HD UK
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19054/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN HD BR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19056/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 6 HD BR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19057/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN BR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19060/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 2 HD BR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19061/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",beIN Sports Max 1 FHD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19062/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",beIN Sports Haber HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19064/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TRT Spor TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19067/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TRT Spor FHD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19068/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",A Spor HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19069/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",TRT Spor HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19072/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Spor Smart 2 HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19073/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tivibu Spor 1 HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19074/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tivibu Spor 3 HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19076/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport F1 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19105/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Rai Sport HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19106/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 24 FHD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19107/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sportitalia Plus HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19108/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Super Tennis HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19111/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Calcio HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19113/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19116/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 1 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19118/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 2 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19119/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 3 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19120/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 4 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19121/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 5 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19122/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 6 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19123/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 7 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19124/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 8 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19125/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Primafila 9 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19126/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport 24 HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19127/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Arena HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19128/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport Golf HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19132/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sky Sport MotoGP HD IT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19133/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Tennis Channel US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19136/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports HD AR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19138/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports HD MX
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19139/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports 506 HD AU
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19143/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports Racing US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19144/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fox Sports 501 Cricket HD AU
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19146/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",FanDuel Sports North US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19152/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",FanDuel Sports Midwest US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19153/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPNews US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19154/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 2 HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19155/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN HD US
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19156/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 1 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19158/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Benfica TV FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19160/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",V Sport Ultra HD SE
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19163/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 1 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19201/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 2 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19202/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 3 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19203/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ESPN 4 HD NL
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19204/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Страна HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19219/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Матч! Боец HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19221/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",MMA-TV.com HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19243/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Футбол HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19244/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Бокс ТВ HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19245/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Spor Smart HD TR
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20060/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Q Arena HD KZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20061/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Q League HD KZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20062/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports 1 FHD KZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20065/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Moldova FHD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20074/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Baltic 1 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20081/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",CineMan Premium
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20112/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fint Ga 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20091/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fint Ga 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20092/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fint Ga 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20093/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fint Ga 4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31682/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20094/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20096/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20095/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20097/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 5
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20098/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Pimple TV 6
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31681/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20099/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 3
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20104/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20103/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 4
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20105/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 5
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20106/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 6
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20107/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 7
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20108/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 8
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20109/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 9
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20110/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 10
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20100/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 12
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20102/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 11
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20101/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 13
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31674/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Vital Sport Drive
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20160/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 1 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20166/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 2 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20167/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 3 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20168/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 4 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20169/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 5 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/20170/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 6 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31648/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast Live 7 HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31649/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",BOX SportCast HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31650/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 14
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31675/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 15
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31676/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 16
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31677/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",ViP Sport 17
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31678/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Betking Live 1
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31679/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Betking Live 2
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31680/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",StrahTV MMA TIME HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31710/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports UA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31754/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports HD UA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31755/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports+ UA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31756/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Setanta Sports+ HD UA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31757/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Суспільне SPORTS HD UA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31750/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Liga de Campeones 3 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31820/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Liga de Campeones 5 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31821/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ LaLiga 4 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31822/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",LaLiga TV Hypermotion HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31823/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31830/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 1 Bar HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31831/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 2 Bar HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31832/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN F1 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31834/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31835/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Liga de Campeones HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31842/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Golf HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31844/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31845/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Real Madrid TV ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31847/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31848/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes 3 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31849/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes 4 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31850/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes 5 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31851/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ LaLiga HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31853/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ LaLiga 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31854/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN LaLiga 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31855/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN LaLiga HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31856/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Teledeporte HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31857/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ LaLiga 3 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31858/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",LaLiga TV Hypermotion 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31859/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Liga de Campeones 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31860/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 3 Bar HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31861/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 4 Bar HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31862/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Gol HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31863/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Liga de Campeones 4 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31864/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",LaLiga TV Hypermotion 3 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31865/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Vamos HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31867/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Deportes 6 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31874/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",M+ Golf 2 HD ES
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31878/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",We Sport TV HD MD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31904/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Diema Sport 3 HD BG
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31917/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Волейбол HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31920/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV HD AZ
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31926/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV+ FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31941/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 1 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31942/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 2 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31943/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 3 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31944/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 4 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31945/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 5 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31946/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 6 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31947/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sport TV 7 FHD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31948/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 1 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31949/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Eurosport 2 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31950/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",A Bola TV HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31951/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Benfica TV HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31952/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Sporting TV HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31953/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 1 PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31954/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 2 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31955/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 3 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31956/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 4 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31957/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",DAZN 5 HD PT
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31958/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",W-Sport HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31959/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fight Network HD CA
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31960/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",FightBox HD
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/31961/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fast Sports FHD AM
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30199/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fast Sports 1 HD AM
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30200/index.m3u8
+#EXTINF:-1 group-title="🔴⚽ SPORTS ",Fast Sports 2 HD AM
+#EXTGRP:🔴 SPORTS
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/30201/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",BR| ESPN HD BR
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19056/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",BR| ESPN 6 HD BR
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19057/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",BR| ESPN 1 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19060/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",BR| ESPN 2 HD BR
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19061/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", BR| SPORTV HD
+http://ssrv88.com:80/7897442120/8964203798/205555.ts
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", BR| SPORTV 2 HD
+http://ssrv88.com:80/7897442120/8964203798/205563.ts
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", BR| SPORTV 3 HD
+http://ssrv88.com:80/7897442120/8964203798/205571.ts
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", CA| TSN 1 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6521/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", CA| TSN 2 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6492/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", CA| TSN 3 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6522/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", CA| TSN 4 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6445/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD", CA| TSN 5 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6517/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | Bein Sports
+http://kstv.us:8080/c2Q2HDqQfM/111770/15922
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | ELEVEN SPORTS HD
+http://kstv.us:8080/c2Q2HDqQfM/111770/23327
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | ESPN 1 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19202/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | ESPN 2HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19201/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | ESPN 3 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19203/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | ESPN U HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19204/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | NFL Channel HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6424/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | NHL Network HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7328/index.m3u8
+#EXTINF:-1 group-title="🔴NSA | SPORTS HD",US | HNL Network HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6500/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD",UK: WORLD POKER TOUR
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/15d59f2f-80da-4448-9bce-775cc9f470f7/1.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", AU| REDBULL TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK| STRONGMAN 
+https://3f4b9dde8740443b9b90459fc7b67cdd.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_StrongmanChampionsLeague/e21d95be-bbb1-442c-bd84-71813dc764ce/0.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL | MOTOWIJA
+http://de.seetv.cc/play/5468/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| DIEMA SPORT HD
+http://ronaldo.tvfor.pro/59Xxas4T4N/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| DIEMA SPORT 2 HD
+http://ronaldo.tvfor.pro/yEa58Rr77G/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| DIEMA SPORT 3 HD
+http://ronaldo.tvfor.pro/394taY3pEN/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| MAX SPORT 1 HD
+http://ronaldo.tvfor.pro/imVJ0eJefpbM/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| MAX SPORT 2 HD
+http://ronaldo.tvfor.pro/t8bqPjUmEXYP/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| MAX SPORT 3 HD
+http://ronaldo.tvfor.pro/AUCDhnAEhYhL/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", BG| MAX SPORT 4 HD
+http://ronaldo.tvfor.pro/AabpjumHgsxF/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", CZ| NOVA SPORT 1 HD
+http://ronaldo.tvfor.pro/ASIlkyrOST/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", CZ| NOVA SPORT 2 HD
+http://ronaldo.tvfor.pro/yGMaNCTrio/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", CZ| SPORT1
+http://ronaldo.tvfor.pro/a7yY2X33Vs/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", CZ| SPORT2
+http://ronaldo.tvfor.pro/mn5P6S6d3F/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 1 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/19004
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17914
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 3 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17916
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 4 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17915
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 5 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/19005
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 6 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/13828
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 7 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/88712
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 8 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/88713
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 9 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/88714
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 10 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/88715
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Premium 1 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/92238
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Premium 2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/92239
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Premium 3 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/92240
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Premium 4 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/163386
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Premium 5 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/163387
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Sport 1x2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/108882
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Fight FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/95395
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Adrenalin HD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/162186
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Arena Tenis HD RS
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/162185
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Max Sport 1 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/107168
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Max Sport 2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/108325
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 1 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17256
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 2 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17254
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 3 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17917
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 4 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17249
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 5 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17250
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 6 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/17251
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 7 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132011
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 8 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132031
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 9 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132032
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", HR| Sport Klub 10 FHD HR
+http://tv.rapidiptv.tvip.xyz:80/KAD5v8fAxs302/OPTt9l072/132033
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR: Canal+ Foot
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941405&extension=ts&play_token=ODWyLygMWo
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR: Canal+ Sport
+http://cdn69630.sp-vpn-vad.com:80/at2sc0r6b4/kmmutt995q/250679
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR| Ligue 1+ 1 ʜᴅ
+http://cdn69630.sp-vpn-vad.com:80/at2sc0r6b4/kmmutt995q/1567323
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR| Ligue 1+ 2 ʜᴅ
+http://cdn69630.sp-vpn-vad.com:80/at2sc0r6b4/kmmutt995q/1567322
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR: EUROSPORTS 1 
+http://151.80.18.177:86/Eurosport_HD/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR: EUROSPORTS 2
+http://151.80.18.177:86/Eurosport_2_HD/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", FR: TRACE SPORT STARS
+https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT: RAI Sport HD
+http://lordstreams.live:80/9857855271/8369553594/661361
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 1 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31578/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 2 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31579/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 3 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31581/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 4 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31582/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 5 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31583/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 6 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31584/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 7 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31585/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 8 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31586/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport 9 HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31587/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", GR| Cosmote Sport Highlights HD GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31588/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPNews
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19154/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN +
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19155/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19156/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN 1 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19201/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN 2 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19202/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN 3 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19203/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", NL| ESPN 4 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/19204/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport 1
+http://de.seetv.cc/play/5456/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport 2
+http://de.seetv.cc/play/5452/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport 3
+http://de.seetv.cc/play/5457/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport FIGHT
+http://de.seetv.cc/play/5458/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport Extra 1
+http://de.seetv.cc/play/5451/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport Extra 3
+http://atc9uyud.socminlt.com/iptv/MZ5Q7LH6922249Z9ERFAV5ZQ/7306/index.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport Extra 4
+http://de.seetv.cc/play/5450/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport PREMIUM 1 SUPER HD
+http://de.seetv.cc/play/5447/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| Polsat Sport PREMIUM 2 SUPER HD
+http://de.seetv.cc/play/5448/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv  
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412275.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv 1
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412243.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv 2
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412250.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv 3
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412257.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv 5
+http://lunar.pm:8080/2052404365/41437862tow/132070
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv 6
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412275.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| sport.tv +
+http://totalplay.site:80/KanDPaUl22/G4utUQvc6M/412234.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| Sporting TV
+http://lunar.pm:8080/2052404365/41437862tow/132073
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 1
+http://lunar.pm:8080/2052404365/41437862tow/132016
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 2
+http://lunar.pm:8080/2052404365/41437862tow/132017
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 3
+http://lunar.pm:8080/2052404365/41437862tow/132018
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 4
+http://lunar.pm:8080/2052404365/41437862tow/132019
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 5
+http://lunar.pm:8080/2052404365/41437862tow/132020
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PL| DAZN 6
+http://de.seetv.cc/play/5445/632F375BC8243BC/video.m3u8
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", PT| DAZN 6 +
+http://lunar.pm:8080/2052404365/41437862tow/132021
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| DIGI SPORT 1 HD
+http://ronaldo.tvfor.pro/UsEnSMArci/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| DIGI SPORT 2 HD
+http://ronaldo.tvfor.pro/GOnDepEJaP/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+http://danbitman.ddns.net:8080/Danny_Stef/gR52whT/33799
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| DIGI SPORT 3 HD
+http://ronaldo.tvfor.pro/lvErOUTOEC/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| DIGI SPORT 4 UHD
+http://ronaldo.tvfor.pro/RMOnaRysTL/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| PRIMA SPORT 1 UHD
+http://ronaldo.tvfor.pro/Rvrw421mEC/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| PRIMA SPORT 2 UHD
+http://ronaldo.tvfor.pro/H42smfgsEC/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| PRIMA SPORT 3 UHD
+http://danbitman.ddns.net:8080/Danny_Stef/gR52whT/157160
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| PRIMA SPORT 4 UHD
+http://danbitman.ddns.net:8080/Danny_Stef/gR52whT/157161
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", RO| PRIMA SPORT 5 UHD
+http://danbitman.ddns.net:8080/Danny_Stef/gR52whT/157162
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", SP| MOVISTAR DEPORTES
+http://planettvweb.com:8091/pablotorres/Ferpab8719/12049
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", SP| MOVISTAR F1
+http://planettvweb.com:8091/pablotorres/Ferpab8719/12048
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", SP| MOVISTAR LIGA CAMPEONES HEVC
+http://planettvweb.com:8091/pablotorres/Ferpab8719/16288
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", SP| MOVISTAR GOLF
+http://planettvweb.com:8091/pablotorres/Ferpab8719/12047
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", SP| Movistar Deportes 2 HD
+http://planettvweb.com:8091/pablotorres/Ferpab8719/22347
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | TNT Sports 1 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | TNT Sports 2 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1091517&extension=ts&play_token=zKzxFKTNmb
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | TNT Sports 3 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894979&extension=ts&play_token=RLLwKaJKqY
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | TNT Sports 4 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894980&extension=ts&play_token=4ofwEIdTU4
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | Sky Sport Uno
+http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136910.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | Sky Sport 24
+http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136941.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | Sky Sport Max
+http://antman1.giize.com/live/valeri1./T9KJ65fzceats/136924.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | Sky Sport Legend
+http://antman1.giize.com/live/valeri1./T9KJ65fzceats/285791.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", UK | Sky Sport Mix
+http://antman1.giize.com/live/valeri1./T9KJ65fzceats/285792.ts
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT GOLF ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661352
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT ARENA ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661347
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT TENNIS ᵁᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661346
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT F1 ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661342
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT FOOTBALL ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661340
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT FOOT ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661339
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT  MMOTOGP ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661336
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT NBA ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661333
+#EXTINF:-1 group-title="🔴EU | SPORTS HD", IT| SKY SPORT CALCIO  ᴴᴰ
+http://lordstreams.live:80/9857855271/8369553594/661330
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KR: AFREECA TV
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", BR: Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", BR: Bahrain Sports 2 
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", BR: Unbeaten 
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 1 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31572/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 2 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31573/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 3 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31574/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 5 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31575/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 6 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31576/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Cytavision Sports 7 GR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/31577/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Sports 1 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/271/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Baltic 1 FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/5069/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Sports 2 HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/270/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Qazaqstan HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/2399/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Sports FHD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/272/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Setanta Sports+ FHD UA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/5068/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", KZ: Viju+ Sport HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PVFZ87KXVB7CRKU5522SXEKT/2007/index.m3u8
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7166/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", GE: Setanta Sports 1 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7169/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", GE: Setanta Sports 2 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7168/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", GE: Setanta Sports 3 HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/2209/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", UA: Setanta Sports+ FHD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5068/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", UA: Setanta Baltic
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5069/index.m3u8
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", TL: PPTV36
+http://3bb.engatetv.com:25461/hstn/line/21
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", TL: MONOMAX SPORT
+http://3bb.engatetv.com:25461/hstn/line/14
+#EXTINF:-1 group-title="🔴AS | SPORTS HD", TL: Thairath TV 32
+http://3bb.engatetv.com:25461/hstn/line/17
+#EXTINF:-1 group-title="📦 MOVIES", TVB VIỆT NAM
+https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CCTV6+
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CCTV7+
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", KIX TV
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", KOREA MOVIES
+https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", RAKUTEN TV
+https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", FX MOVIES
+https://fxtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", MOVIE BOX
+https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Cinema
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/5051/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", CINEMAX
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6152/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7014/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO2
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7005/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO3
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6987/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19046/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO 2HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19045/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Mundi
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19047/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Plus
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19048/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Pop
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19049/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", HBO Signature
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19050/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN White
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6950/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN Black
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6952/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", AXN HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/7008/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Pro Cinema
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/6951/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", SONY CINE
+https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Magic Action HD
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/18066/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF Netflix
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19427/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF HBO
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/19428/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", VF MARVEL
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/16051/index.m3u8
+#EXTINF:-1 group-title="📦 MOVIES", Z!Crime
+http://lutik.kazaktelekom.com/iptv/5UVGP564T2GFDE/14136/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", TÀU BUÔN NGƯỜI
+https://v7.kkphimplayer7.com/20260820/Bg8E38Qv/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", SPIDERMAN: KHỞI ĐẦU MỚI
+https://www.1phim21.com/pmm2/a01ba3f249589bcbfdb7eed0dc236efb.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", TRO TÀN VÙNG LÊN
+https://a.kvp726.com/20261001/XEsJsJ3H/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", VÙNG ĐẤT SÓI
+https://v7.kkphimplayer7.com/20260827/Vvs8HzME/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", AVENGERS: HỒI KẾT
+https://s6.kkphimplayer6.com/20250914/lfw8mcwz/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", SỬ THI ODYSSEY
+https://v7.kkphimplayer7.com/20260827/eLQxtR5y/index.m3u8
+#EXTINF:-1 group-title="🔴 PHIM CHIẾU RẠP", TRẬN CHIẾN CUỐI CÙNG
+https://v7.kkphimplayer7.com/20260510/yBcpn0fw/index.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch541_425_305", CCTV1
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://upload.wikimedia.org/wikipedia/he/2/2f/1920px-CCTV-2_Logo.svg.png", CCTV2
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f2/CCTV3.png/revision/latest/scale-to-width-down/680?cb=20230514030148&path-prefix=vi", CCTV3
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/da/CCTV4.png/revision/latest?cb=20230520135601&path-prefix=vi", CCTV4
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/8/86/CCTV5.png/revision/latest/scale-to-width-down/1280?cb=20250201092935&path-prefix=vi", CCTV5
+https://cdn.qd.je/163189/cctv5
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/62/CCTV5%2B_logo.png/revision/latest?cb=20220226104639&path-prefix=vi", CCTV5+
+https://cdn.qd.je/163189/cctv5p
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/d9/CCTV6.png/revision/latest?cb=20230816063202&path-prefix=vi", CCTV6
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a6/CCTV7_tr%C6%B0%E1%BB%9Bc_2019.png/revision/latest/scale-to-width-down/1547?cb=20230104111736&path-prefix=vi", CCTV7
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://www.tvchinese.net/uploads/tv/cctv8.jpg", CCTV8 
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/CCTV-9.png/revision/latest?cb=20220111064222", CCTV9
+http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmUMEKDTwahilfUCb6CEmVmyRG5vjn-1QAUQ&usqp=CAU", CCTV10
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ecd51263-bb0f-4465-af86-f7ed25e58e70/dew5uz3-0d3f3caa-7ac2-4c9d-aaf5-8aa6abc33f4b.png/v1/fill/w_1280,h_550/cctv11_logo_by_amazingtoludada3000_dew5uz3-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTUwIiwicGF0aCI6IlwvZlwvZWNkNTEyNjMtYmIwZi00NDY1LWFmODYtZjdlZDI1ZTU4ZTcwXC9kZXc1dXozLTBkM2YzY2FhLTdhYzItNGM5ZC1hYWY1LThhYTZhYmMzM2Y0Yi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.8ug6Sn5aUfjIJREthEuWeK0cIMretxYjCpnyiH0U2BM", CCTV11
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/7b/CCTV12.png/revision/latest/scale-to-width-down/1131?cb=20230513114830&path-prefix=vi", CCTV12
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/e4/CCTV13.png/revision/latest/scale-to-width-down/1131?cb=20230513114844&path-prefix=vi", CCTV13
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/happy-heroes/images/c/c8/CCTV-14_Logo.png/revision/latest?cb=20201002050804", CCTV14
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://i.imgur.com/MXep2Zc.png", CCTV15
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CCTV-16.png/revision/latest?cb=20211107032828", CCTV16
+https://cdn.qd.je/163189/cctv16
+#EXTINF:-1 group-title="🇨🇳| Trung Quốc" tvg-logo=" https://i.imgur.com/omJsYRq.png", CCTV17
+http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="📦 MOVIES", TVB VIỆT NAM
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="📦 MOVIES", CCTV6+
